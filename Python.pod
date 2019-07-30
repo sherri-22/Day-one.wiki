@@ -1,4 +1,4 @@
-# Welcome to the Day-one wiki!
+********# Welcome to the Day-one wiki!
 
 ## Python Projects:
 ### Calculator 
